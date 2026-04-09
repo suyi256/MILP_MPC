@@ -242,9 +242,9 @@ config = {
 ```bibtex
 @software{ev_charging_optimization,
   title = {Multi-Objective EV Charging Optimization with Hierarchical Control},
-  author = {Your Name},
-  year = {2024},
-  url = {https://github.com/yourusername/mul_target_test}
+  author = {suyi256},
+  year = {2026},
+  url = {https://github.com/suyi256/MILP_MPC}
 }
 ```
 
